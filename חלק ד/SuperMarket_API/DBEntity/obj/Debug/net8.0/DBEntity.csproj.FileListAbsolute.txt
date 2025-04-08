@@ -1,0 +1,22 @@
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\bin\Debug\net8.0\DBEntity.deps.json
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\bin\Debug\net8.0\DBEntity.dll
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\bin\Debug\net8.0\DBEntity.pdb
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.AssemblyInfoInputs.cache
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.AssemblyInfo.cs
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.dll
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\obj\Debug\net8.0\refint\DBEntity.dll
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.pdb
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DBEntity\obj\Debug\net8.0\ref\DBEntity.dll
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\bin\Debug\net8.0\DBEntity.deps.json
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\bin\Debug\net8.0\DBEntity.dll
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\bin\Debug\net8.0\DBEntity.pdb
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.AssemblyInfoInputs.cache
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.AssemblyInfo.cs
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.dll
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\obj\Debug\net8.0\refint\DBEntity.dll
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\obj\Debug\net8.0\DBEntity.pdb
+C:\Users\user\Documents\אילה\SuperMarket_API\DBEntity\obj\Debug\net8.0\ref\DBEntity.dll

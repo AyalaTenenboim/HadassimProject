@@ -1,0 +1,22 @@
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\bin\Debug\net8.0\DTO.deps.json
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\bin\Debug\net8.0\DTO.dll
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\bin\Debug\net8.0\DTO.pdb
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.AssemblyInfoInputs.cache
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.AssemblyInfo.cs
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.dll
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\obj\Debug\net8.0\refint\DTO.dll
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.pdb
+C:\Users\user\Documents\אילה\פרויקט הדסים חלק ד'\SuperMarket_API\DTO\obj\Debug\net8.0\ref\DTO.dll
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\bin\Debug\net8.0\DTO.deps.json
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\bin\Debug\net8.0\DTO.dll
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\bin\Debug\net8.0\DTO.pdb
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.AssemblyInfoInputs.cache
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.AssemblyInfo.cs
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.dll
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\obj\Debug\net8.0\refint\DTO.dll
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\obj\Debug\net8.0\DTO.pdb
+C:\Users\user\Documents\אילה\SuperMarket_API\DTO\obj\Debug\net8.0\ref\DTO.dll

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\SuperMarket_API.props" />
+</Project>
